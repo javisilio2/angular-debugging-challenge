@@ -1,40 +1,52 @@
-# Angular Debugging Challenge
+# Web interview repo
 
-## Overview
-Welcome to the Angular Debugging Challenge! This repository contains a basic Angular application representing a simple to-do list. The application has a few intentional bugs that you are required to identify and fix. The exercise tests your understanding of Angular fundamentals, including components, services, data binding, and debugging skills.
+## Purpose of this repository
 
-## Getting Started
+This repository is used to evaluate a candidate's front‑end skills.
 
-### Prerequisites
-Before you begin, make sure you have the following installed:
-- Node.js (https://nodejs.org/)
-- Angular CLI (https://angular.io/cli)
+## Evaluation phases
 
-### Installation
-1. Clone the repository:
-   git clone [https://github.com/ppsdang/angular-debugging-challenge](https://github.com/ppsdang/angular-debugging-challenge)
-2. Navigate to the project directory:
-   cd angular-debugging-challenge
-3. Install the necessary packages:
-   npm install
+### 1 - Git
 
-### Running the Application
-1. Start the Angular application:
-   ng serve
-2. Open your browser and navigate to http://localhost:4200/.
+In this phase, the candidate should:
 
-## Your Task
-Your task is to debug and fix the issues in the application. The application is intended to allow users to add tasks to a to-do list and display them. Specifically, you need to:
+1. Clone the repository.  
+2. Create a new branch from `develop`.  
+3. Rebase the new branch onto another branch (as indicated by the interviewer).
 
-1. Ensure that the form input properly binds to the component property.
-2. Correctly update the list of tasks when a new task is added.
-3. Prevent empty or whitespace-only task entries.
+### 2 - Build
 
-## Tips
-- Carefully read through the code in each file. The issues could be in any of the following files:
-- `app.module.ts`
-- `app.component.ts` and `app.component.html`
-- `todo/todo.component.ts`, `todo/todo.component.html`, and `todo/todo.component.css`
-- `todo.service.ts`
-- Pay attention to Angular concepts like modules, components, services, data binding, and form handling.
-- Use browser developer tools and Angular CLI tools to help identify and fix issues.
+In this phase, the candidate should:
+
+- Install the dependencies.  
+- Build and run the project.  
+- Fix any issues that prevent the project from building or starting.
+
+### 3 - Runtime
+
+In this phase, the candidate should:
+
+- Run the application in the browser.  
+- Inspect the browser console.  
+- Fix the errors and warnings that appear at runtime.
+
+### 4 - Render
+
+In this phase, the candidate should:
+
+- Review how the UI is rendered.  
+- Identify rendering/layout/UX issues.  
+- Fix the problems so the application behaves and looks as expected.
+
+### 5 - New feature
+
+In this phase, the candidate should:
+
+- Add a new feature to **remove a todo** item from the list.
+
+### 6 - Code evaluation
+
+In this phase, the candidate should:
+
+- Review and evaluate the existing code.  
+- Propose and, if possible, implement improvements (structure, readability, performance, testing, best

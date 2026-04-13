@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { TodoService } from './todo.service';
+import { FormControl, FormGroup } from '@angular/forms';
 
 @Component({
   selector: 'app-todo',
@@ -7,8 +8,11 @@ import { TodoService } from './todo.service';
   styleUrls: ['./todo.component.css']
 })
 export class TodoComponent {
-  newTodo: string = '';
+
   todos: string[] = [];
+  todoForm = new FormGroup({
+    newTodo: new FormControl('')
+  })
 
   constructor(private todoService: TodoService) { }
 
@@ -17,7 +21,7 @@ export class TodoComponent {
   }
 
   addTodo() {
-    this.todoService.addTodo(this.newTodo);
-    this.newTodo = '';
+    this.todoService.addTodo(this.todoForm.get('newTodo')?.value || '');
+    this.todoForm.get('newTodo')?.setValue('');
   }
 }
