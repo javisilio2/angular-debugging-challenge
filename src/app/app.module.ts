@@ -11,8 +11,7 @@ import { ReactiveFormsModule } from '@angular/forms';
     TodoComponent
   ],
   imports: [
-    BrowserModule,
-    ReactiveFormsModule
+    BrowserModule
   ],
   providers: [TodoService],
   bootstrap: [AppComponent]
